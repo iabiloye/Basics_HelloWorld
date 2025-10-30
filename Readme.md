@@ -15,6 +15,6 @@ I used Python with Visual Studio code which provide efficent enviroment for edit
 
 GeeksforGeeks
 
-* [Web Site Name](https://www.geeksforgeeks.org/python/python-programming-language-tutorial/)
+* [GeeksforGeeks](https://www.geeksforgeeks.org/python/python-programming-language-tutorial/)
 
-* [Web Site Name](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+* [GitHub Docs](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
